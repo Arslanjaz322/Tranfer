@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "transfer-set-db",
-      "database_id": "PASTE-YOUR-D1-DATABASE-ID-HERE",
+      "database_id": "7c955091-eca6-4a55-86a9-6eca00667f7f",
       "migrations_dir": "migrations"
     }
   ]
