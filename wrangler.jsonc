@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tranfer-set",
+  "main": ".output/server/index.mjs",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".output/public"
+  },
+  "observability": { "enabled": true },
+
+  // The database (Cloudflare D1). Keep the binding name exactly "DB".
+  // Paste your own database_id (SETUP-GUIDE.md, step 3) before you deploy.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "transfer-set-db",
+      "database_id": "PASTE-YOUR-D1-DATABASE-ID-HERE",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
