@@ -35,3 +35,4 @@ npm run dev
 - **Hosting:** Cloudflare Workers, deployed from GitHub.
 
 Start with **[SETUP-GUIDE.md](./SETUP-GUIDE.md)**. Short references: [FIREBASE-SETUP.md](./FIREBASE-SETUP.md), [DEPLOY-CLOUDFLARE.md](./DEPLOY-CLOUDFLARE.md).
+
